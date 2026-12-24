@@ -57,7 +57,6 @@ Open a terminal in your backend folder and install the required Python packages.
 
 ```bash
 pip install -r requirements.txt
-pip install flask-cors requests
 ```
 
 Start the Flask server.
@@ -91,7 +90,7 @@ Follow the numbered on-screen prompts (0–5) to add, view, update, delete, or s
 
 ## API Endpoints Reference
 
-If you want to test the backend directly with tools like Postman or curl
+If you want to test the backend directly with tools like Postman or Insomnia
 
 ## API Endpoints
 
