@@ -51,6 +51,13 @@ Node.js (v18+) & npm
 
 Because this is a full-stack app, you will run the Backend and Frontend in separate terminal windows.
 
+Create and activate the virtual environment.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
 1. Start the Backend Server (Flask)
 
 Open a terminal in your backend folder and install the required Python packages.
@@ -62,7 +69,7 @@ pip install -r requirements.txt
 Start the Flask server.
 
 ```bash
-python app.py
+python3 ./server/app.py
 ```
 
 The API will start running at [http://127.0.0.1:5555](http://127.0.0.1:5555). Leave this terminal open!
@@ -72,6 +79,7 @@ The API will start running at [http://127.0.0.1:5555](http://127.0.0.1:5555). Le
 Open a second terminal in your frontend folder, install dependencies, and start the development server.
 
 ```bash
+cd ./client/client/src/
 npm install
 npm run dev
 ```
@@ -83,7 +91,7 @@ Open the local URL shown in your terminal (usually <http://localhost:5173>) in y
 If you prefer managing your inventory from the command line instead of the browser, open a third terminal (while app.py is still running) and run:
 
 ```bash
-python cli.py
+python3  ./server/cli.py
 ```
 
 Follow the numbered on-screen prompts (0–5) to add, view, update, delete, or search for products.
